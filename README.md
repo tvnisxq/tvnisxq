@@ -20,6 +20,9 @@
 <a href="https://stackoverflow.com/users/30982913" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="30982913" height="30" width="40" /></a>
 <a href="https://kaggle.com/tvnisxq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="tvnisxq" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/tvnisxq" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="tvnisxq" height="30" width="40" /></a>
+<a href="https://medium.com/@tvnisxq" target="_blank">
+  <img align="center" src="https://cdn.simpleicons.org/medium/white" alt="Medium" height="30" width="30" />
+</a>
 </p>
 
 <h2 align="center" style="font-size: 36px; display: flex; align-items: center; justify-content: center;">
