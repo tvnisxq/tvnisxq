@@ -7,11 +7,12 @@
   <img src="https://komarev.com/ghpvc/?username=tvnisxq&label=Profile%20views&color=000000&style=flat" alt="tvnisxq" />
 </p>
 
-▷ I'm currently working on Data Structures & Algorithms and Computer Vision Projects, learning about Machine Learning, Computer Vision and Deep Learning.
+▷ I'm currently working on Distributed Systems, Big Data Technologies, Linux, Cloud & Artificial Intelligence and Machine Learning.
+▷ My core areas of interests include Linux, Spark, Attention mechanisms, Inference, Vector Embeddings of AI Systems and the Math behind them. 
 
 ▷ Feel free to send a Collaboration Request mail for Machine Learning Projects.
 
-▷ Here's my mail: **ponasanthem@gmail.com**
+▷ Here's my mail: **tanishqsmail@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
