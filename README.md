@@ -38,6 +38,6 @@
 
 ---
 
-<p align="left">
+<p align="center">
   <img src="https://github-readme-streak-stats-eight.vercel.app/?user=tvnisxq&theme=dark&hide_border=true&ring=79ff97&fire=79ff97&currStreakLabel=79ff97&background=151515" alt="GitHub Streak Stats" />
 </p>
