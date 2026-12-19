@@ -7,7 +7,9 @@
 </p>
 
 ▷ I'm currently working on Distributed Systems, Big Data Technologies, Linux, Cloud & Artificial Intelligence and Machine Learning.
+
 ▷ My core areas of interests include Linux, Spark, Attention mechanisms, Inference, Vector Embeddings of AI Systems and the Math behind them. 
+
 ▷ Feel free to send a Collaboration Request or any other query related to work @ **tanishqsmail@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
